@@ -1,10 +1,11 @@
 Welcome to the leopardrobotics.github.io wiki!
 
-Help make this a useful resource! Join the leopardrobotics organization and build this wiki!
+Help make this a useful resource! Join the Leopard Robotics organization and build this wiki!
 
 # Questions for Mentors
 
 ## What do we need to do for background checks?
+
 There are two background checks we must complete...
 
 ## How are the finances going to work? How will we collect fees?
@@ -19,11 +20,17 @@ There are two background checks we must complete...
 
 # Questions for Parents
 
+## How much is the 2017-2018 season fee going to be?
+
 ## How often do the children meet?
 
 ## How much time is involved?
 
 # Questions for Students
+
+## What grade do I have to be to participate?
+
+## Do I have to have a computer?
 
 # Questions for Everyone
 ## How do I use Slack? What is it?
