@@ -32,6 +32,8 @@ There are two background checks we must complete...
 
 ## Do I have to have a computer?
 
+## I didn't sign up on time this Spring (or I just arrived in the district this Fall), can I still join?
+
 # Questions for Everyone
 ## How do I use Slack? What is it?
 
