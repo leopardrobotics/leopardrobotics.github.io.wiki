@@ -9,6 +9,8 @@ There are two background checks we must complete...
 
 ## How are the finances going to work? How will we collect fees?
 
+## How often do the mentors meet?
+
 ## What do we have to get done before the end of the school year?
 
 ## What can we do over the summer?
@@ -22,3 +24,11 @@ There are two background checks we must complete...
 ## How much time is involved?
 
 # Questions for Students
+
+# Questions for Everyone
+## How do I use Slack? What is it?
+
+## How do I communicate with my team?
+
+## How do I communicate with the club?
+
