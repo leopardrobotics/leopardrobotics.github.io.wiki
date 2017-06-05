@@ -22,7 +22,7 @@ We are asking for a $100 participation fee for each student, with the assumption
 
 ## How often do the children meet?
 
-Teams will meet approximately twice per week once the school season begins, one weekday evening, and Saturday afternoons. During the summer, we hope to have a handful of events or gatherings to introduce the kids to the robot kits and get started with programming.
+Teams will meet approximately twice per week once the school season begins, one weekday evening, and Saturday afternoons. During the summer, we hope to have a handful of events or gatherings to introduce the kids to the robot kits, get started with programming, or maybe do a fundraising event (such as a carwash, etc.).
 
 ## How much time is involved?
 
