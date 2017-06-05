@@ -34,7 +34,7 @@ We expect the weeknight project nights to last a couple of hours, with Saturday'
 
 We are accepting students from grade 6 through grade 8. FIRST Tech Challenge is officially open to 7th through 12th grade students. Each of the Woodbury area High Schools has a FIRST Robotics Challenge team, which students would likely enter in 9th grade. We have currently accepted as many sixth graders as we can without starting a new team and asking for three new parent mentors to lead that team.
 
-## Do I have to have a computer?
+## Do I need a computer?
 
 No, but it would be helpful. The robots are programmed with software that can be downloaded and installed on any Macintosh, Windows, or Linux computer. Source code for your robot can be shared here on the GitHub site for your teams, making it possible to work on the program for your robot remotely.
 
