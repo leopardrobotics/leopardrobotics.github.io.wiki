@@ -28,6 +28,10 @@ Teams will meet approximately twice per week once the school season begins, one 
 
 We expect the weeknight project nights to last a couple of hours, with Saturday's lasting up to three to four hours. Children are not expected to make it to every meeting, but are encouraged to spend as much time as they can working with their teammates.
 
+## My child attends a different school in District 833. Can he/she still participate?
+
+_Only if that school doesn't offer the same programming._ Otherwise, your child _can_ participate with our teams!
+
 # Questions for Students
 
 ## What grade do I have to be to participate?
